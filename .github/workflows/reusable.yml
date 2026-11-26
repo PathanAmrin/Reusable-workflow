@@ -3,7 +3,7 @@ name: Reusable Workflow
 on:
   workflow_call:
     inputs:
-      greeting:
+      name:
         description: enter the name
         required: true
         type: string
@@ -13,4 +13,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Greeting
-        run: echo "Hi ${{inputs.greeting}} welcome to the reusable workflow"
+        run: echo "Hi ${{inputs.name}} welcome to the reusable workflow"
